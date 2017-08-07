@@ -112,7 +112,8 @@ $qoqa --build 0.1.0
 This command needs to be run in the same directory as the env directory
 
 The above command will generate the required files needed to begin the release process.
-If its the first time running the command it will generate the following files
+
+If it's the first time running the command it will generate the following files.
 * fruit
     * debian
     * env
@@ -120,6 +121,25 @@ If its the first time running the command it will generate the following files
     * MANIFEST.in
     * requirements.txt
     * setup.py
+
+### Debian directory
+The debian directory contains the following files
+* changelog
+* compat
+* control
+* fruit.service
+* postinst
+* rules
+
+* Changelog file -  contains documentation about all the changes made to the package
+* compat file -  sets he compatibility level of the project
+* control file -  contains details about the project eg: Descriptions, dependencies etc
+* fruit.service file - This is a systemd unit that will run the django project as a service
+* posint file - 
+
+
+
+
 
 
 
