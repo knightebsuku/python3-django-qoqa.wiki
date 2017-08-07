@@ -27,8 +27,8 @@ A directory with the following file structure will be created.
 
 This will create a directory with the following sub-directories
 * fruit
-    env
-    fruit
+    *env
+    *fruit
 
 The env directory houses all the virtual environment files.
 * env
