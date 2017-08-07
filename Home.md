@@ -40,6 +40,7 @@ The fruit subdirectory will contain the traditional django project structure wit
 * fruit
     * fruit
     * fruit.cfg
+    * __init__.py
     * manage.py
     * production.cfg
 
@@ -93,15 +94,33 @@ So now we have the following directory structure
     * manage.py
     * production.cfg
 
-
-
+So now we can continue on developing out project.
 
 ## Building the Django Project
+So now you are ready to build and release your django project.
+
+First we'll create a `requirements.txt` file
+
 ```
-$qoqa --build <version>
+$pip freeze > requirements.txt
 ```
-The above command will generate the required files needed to begin the release process
+This command needs to be run in the same directory as the projects env directory
+
+```
+$qoqa --build 0.1.0
+```
+This command needs to be run in the same directory as the env directory
+
+The above command will generate the required files needed to begin the release process.
 If its the first time running the command it will generate the following files
+* fruit
+    * debian
+    * env
+    * fruit
+    * MANIFEST.in
+    * requirements.txt
+    * setup.py
+
 
 
 
