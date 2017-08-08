@@ -94,12 +94,12 @@ So now we have the following directory structure
     * manage.py
     * production.cfg
 
-So now we can continue on developing out project.
+So now we can continue on developing our project.
 
 ## Building the Django Project
 So now you are ready to build and release your django project.
 
-First we'll create a `requirements.txt` file
+First we'll need create a `requirements.txt` file
 
 ```
 $pip freeze > requirements.txt
